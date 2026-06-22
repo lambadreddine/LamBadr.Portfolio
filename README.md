@@ -59,8 +59,8 @@ Industrial Maintenance Engineer and PhD Researcher with a strong foundation in r
 **Master's Thesis Project**
 Conducted a rigorous condition-monitoring study on a localized machinery test rig to detect, characterize, and isolate low-frequency structural anomalies from high-frequency component defects using multi-axial vibration signatures.
 * **Experimental Foundation:** Acquired multi-speed (10 Hz to 25 Hz) tri-axial vibration signals (Vertical, Horizontal, Axial) via a Model 603C01 accelerometer streamed through NI LabVIEW.
-* **Structural Fault Mapping:** Isolated **Angular Misalignment** along the **Axial plane**, identifying a dominant $1\times f_r$ harmonic signature in the *displacement* domain and key $3\times f_r$ / $4\times f_r$ harmonic multipliers in the *velocity* domain.
-* **Component Fault Mapping:** Diagnosed localized **Bearing Outer-Race Defects** along the **Horizontal Radial plane** using *acceleration* signals, triggering immediate alarms via time-domain **Kurtosis** spikes and isolating specific fault lines ($BPFO$) via **Hilbert Envelope Analysis**.
+* **Structural Fault Mapping:** Isolated **Angular Misalignment** along the **Axial plane**, identifying a dominant 1 f_r harmonic signature in the *displacement* domain and key 3f_r 4f_r harmonic multipliers in the *velocity* domain.
+* **Component Fault Mapping:** Diagnosed localized **Bearing Outer-Race Defects** along the **Horizontal Radial plane** using *acceleration* signals, triggering immediate alarms via time-domain **Kurtosis** spikes and isolating specific fault lines (BPFO) via **Hilbert Envelope Analysis**.
 * **Core Tech Stack:** MATLAB • Signal Processing • Condition-Based Maintenance • Time/Frequency Demodulation
 ![Workflow](workflow.jpg)
 
@@ -71,7 +71,7 @@ Conducted a rigorous condition-monitoring study on a localized machinery test ri
 Developed an end-to-end automated artificial intelligence pipeline to identify, isolate, and classify multiple mechanical faults by applying multi-level wavelets and machine learning classifiers on experimental test rig data.
 
 * **The AI Pipeline:** Applied sequence preprocessing (Normalization & Segmentation) followed by a **5-Level Discrete Wavelet Transform (DWT)** to extract time-frequency coefficients.
-* **Feature Engineering:** Built a robust **Feature Matrix** by extracting 10 distinct statistical metrics (Kurtosis, RMS, Crest Factor, Skewness, etc.) across all wavelet details ($D_1-D_5$) and approximations ($A_5$).
+* **Feature Engineering:** Built a robust **Feature Matrix** by extracting 10 distinct statistical metrics (Kurtosis, RMS, Crest Factor, Skewness, etc.) across all wavelet details (D_1-D_5) and approximations (A_5).
 * **Model Optimization:** Evaluated classical classifiers (SVM, KNN, Naive Bayes, Random Forest) against Deep Learning, where a **Feedforward Neural Network (FNN)** achieved a champion classification accuracy of **99.7%** across 4 classes (Healthy, Unbalance, Misalignment, Outer-Race Fault).
 * **Core Tech Stack:** Machine Learning • Feedforward Neural Networks (FNN) • MATLAB  • Wavelet Decomposition (DWT) • Feature Extraction
 
