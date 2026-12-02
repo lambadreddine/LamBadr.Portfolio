@@ -98,6 +98,9 @@ Implemented a sophisticated, end-to-end deep learning diagnostic network that pr
 
 ### Conference Papers
 [![ORCID Profile](https://img.shields.io/badge/ORCID-0009--0003--3792--8136-A6CE39?style=flat&logo=orcid&logoColor=white)](https://orcid.org/0009-0003-3792-8136)
+- Research paper: A Dual-Branch Deep Network with Bidirectional Cross-Modal Attention for Vibration-Based Fault Diagnosis.
+                  Journal of Vibration Engineering & Technologies (2026).
+- National Conference on Applied Sciences (NCAS '2026) Recent Advances in Engineering, Technology and Sustainable Development (2026).
 - Conference on Mechanical Sciences (2025)
 - Conference on Environmental Sciences and Sustainability (CESS’25) (2025)
   
@@ -115,5 +118,3 @@ Implemented a sophisticated, end-to-end deep learning diagnostic network that pr
 
 ---
 
-## 📄 Download Full CV
-📥 [Download CV.pdf](./files/CV.pdf)
